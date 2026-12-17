@@ -1,0 +1,39 @@
+[workspace]
+resolver = "2"
+members = [
+    ".",
+    "crates/core",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77.2"
+license = "MIT"
+repository = "https://github.com/hangvlog/tauri-plugin-release-push"
+homepage = "https://github.com/hangvlog/tauri-plugin-release-push"
+
+[package]
+name = "tauri-plugin-release-push"
+version.workspace = true
+description = "Server-pushed update, ETag-cached announcement feed, SHA-256 staged download, and idle-window install state machine for Tauri 2"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+readme = "README.md"
+keywords = ["tauri", "updater", "announcements", "push-update", "self-hosted"]
+categories = ["os", "network-programming"]
+include = ["/src", "/permissions", "/build.rs", "/README.md", "/LICENSE"]
+links = "tauri-plugin-release-push"
+
+[build-dependencies]
+tauri-plugin = { version = "2", features = ["build"] }
+
+[dependencies]
+release-push-core = { path = "crates/core", version = "0.1.0" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = "2"
+tokio = { version = "1", features = ["sync", "time"] }

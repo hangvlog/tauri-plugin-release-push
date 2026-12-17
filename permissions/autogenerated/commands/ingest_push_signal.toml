@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-ingest-push-signal"
+description = "Enables the ingest_push_signal command without any pre-configured scope."
+commands.allow = ["ingest_push_signal"]
+
+[[permission]]
+identifier = "deny-ingest-push-signal"
+description = "Denies the ingest_push_signal command without any pre-configured scope."
+commands.deny = ["ingest_push_signal"]

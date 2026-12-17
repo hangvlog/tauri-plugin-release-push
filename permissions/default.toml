@@ -1,0 +1,10 @@
+[default]
+description = "Allows reading announcements, checking release status, dismissing banners, and staging verified updates."
+permissions = [
+  "allow-get-status",
+  "allow-check-now",
+  "allow-get-announcements",
+  "allow-dismiss-announcement",
+  "allow-ingest-push-signal",
+  "allow-stage-update",
+]

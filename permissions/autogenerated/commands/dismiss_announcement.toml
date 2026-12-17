@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-dismiss-announcement"
+description = "Enables the dismiss_announcement command without any pre-configured scope."
+commands.allow = ["dismiss_announcement"]
+
+[[permission]]
+identifier = "deny-dismiss-announcement"
+description = "Denies the dismiss_announcement command without any pre-configured scope."
+commands.deny = ["dismiss_announcement"]
